@@ -1,6 +1,6 @@
 const kinds = ["movie"];
 const title = "Video de archivo";
-const acceptedLicenses = new Set(["CC0-1.0", "PDM-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-3.0"]);
+const acceptedLicenses = new Set(["CC0-1.0", "PDM-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-3.0", "CC-BY-SA-3.0"]);
 function items(catalog) {
     if (!Array.isArray(catalog.items)) throw new TypeError("El catálogo requiere items");
     return catalog.items.filter((item) => {
